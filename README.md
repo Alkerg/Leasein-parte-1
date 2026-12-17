@@ -10,6 +10,10 @@
 | Frontend | Vue 3, Vite 8, PrimeVue 4, PrimeIcons |
 | Contenedores | Docker, Docker Compose |
 
+## Depliegue en producción
+
+- **Frontend**: https://leasein-parte-1.vercel.app
+- **Backend**: https://leasein-parte-1-production.up.railway.app
 
 ## Ejecución local con Docker
 
@@ -47,10 +51,6 @@ Se levantan tres contenedores:
 El backend espera a que PostgreSQL esté listo (healthcheck). Al arrancar ejecuta automáticamente las migraciones y el seeder, que carga 30 equipos de ejemplo.
 
 ### 4. Comprobar que todo funciona
-
-
-
- 
 
 Abre **http://localhost:8081** en el navegador:
    - Escribe `EQ` en el filtro de la columna Código: aparecen `EQ001`, `EQ-A12`, `NB-EQ-15`, etc.
