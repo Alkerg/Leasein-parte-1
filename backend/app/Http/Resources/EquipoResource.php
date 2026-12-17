@@ -12,13 +12,6 @@ use Illuminate\Http\Resources\Json\JsonResource;
 class EquipoResource extends JsonResource
 {
     /**
-     * Return the collection as a plain JSON array (no "data" wrapper).
-     *
-     * @var string|null
-     */
-    public static $wrap = null;
-
-    /**
      * Transform the resource into an array.
      *
      * @return array{id: int, codigo: string, tipo: string, cliente: string, estado: string, fecha_entrega: string|null}
