@@ -23,3 +23,14 @@ async function request(path, options = {}) {
 export function getEquipos() {
   return request('/equipos')
 }
+
+/**
+ * @param {string[]} codigos
+ * @returns {Promise<{encontrados: string[], no_encontrados: string[]}>}
+ */
+export function validarEquipos(codigos) {
+  return request('/validar-equipos', {
+    method: 'POST',
+    body: JSON.stringify({ codigos }),
+  })
+}
