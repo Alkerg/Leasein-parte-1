@@ -15,4 +15,10 @@ export default defineConfig({
       '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
   },
+  server: {
+    // In development, /api is forwarded to the Laravel API running in Docker (port 8001).
+    proxy: {
+      '/api': 'http://localhost:8001',
+    },
+  },
 })
